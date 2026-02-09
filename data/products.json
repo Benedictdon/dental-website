@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "name": "Arctic Blast Whitening",
+    "category": "Toothpastes",
+    "price": 8.99,
+    "image": "https://picsum.photos/seed/toothpaste1/400/400",
+    "description": "Professional strength whitening with a cool mint finish. Removes 90% of surface stains.",
+    "ratings": [4, 5, 5, 4, 3]
+  },
+  {
+    "id": 2,
+    "name": "Eco-Bamboo Manual Brush",
+    "category": "Brushes",
+    "price": 5.50,
+    "image": "https://picsum.photos/seed/brush1/400/400",
+    "description": "Biodegradable handle with soft, charcoal-infused bristles for gentle gum care.",
+    "ratings": [5, 5, 4]
+  },
+  {
+    "id": 3,
+    "name": "Bubblegum Burst Gel",
+    "category": "Kids Products",
+    "price": 4.99,
+    "image": "https://picsum.photos/seed/kids1/400/400",
+    "description": "Fun flavor that kids love! Fortified with fluoride to protect developing teeth.",
+    "ratings": [5, 5, 5, 4]
+  },
+  {
+    "id": 4,
+    "name": "SonicPulse Pro 3000",
+    "category": "Electrical Accessories",
+    "price": 89.99,
+    "image": "https://picsum.photos/seed/sonic1/400/400",
+    "description": "High-frequency sonic vibrations for a deep clean. Features 3 modes and a 2-min timer.",
+    "ratings": [5, 5, 5, 5, 5]
+  },
+  {
+    "id": 5,
+    "name": "Ultra-Glide Dental Tape",
+    "category": "Toothpastes",
+    "price": 3.49,
+    "image": "https://picsum.photos/seed/floss1/400/400",
+    "description": "Smooth, shred-resistant tape that slides easily between tight teeth.",
+    "ratings": [4, 4, 3]
+  },
+  {
+    "id": 6,
+    "name": "Junior Electric Explorer",
+    "category": "Kids Products",
+    "price": 24.99,
+    "image": "https://picsum.photos/seed/kidsbrush/400/400",
+    "description": "Battery-powered brush with light-up timer to encourage 2-minute brushing.",
+    "ratings": [4, 5, 5]
+  },
+  {
+    "id": 7,
+    "name": "Sensitive Care Enamel Shield",
+    "category": "Toothpastes",
+    "price": 9.25,
+    "image": "https://picsum.photos/seed/sensitive/400/400",
+    "description": "Specifically formulated for tooth sensitivity. Builds a protective layer over exposed dentin.",
+    "ratings": [5, 4, 5]
+  },
+  {
+    "id": 8,
+    "name": "Precision Tip Interdental",
+    "category": "Brushes",
+    "price": 6.99,
+    "image": "https://picsum.photos/seed/interdental/400/400",
+    "description": "Specialized brushes for cleaning between braces, bridges, and implants.",
+    "ratings": [4, 4]
+  },
+  {
+    "id": 9,
+    "name": "WaterJet Power Flosser",
+    "category": "Electrical Accessories",
+    "price": 59.95,
+    "image": "https://picsum.photos/seed/waterjet/400/400",
+    "description": "Pulsating water stream removes debris and plaque from hard-to-reach areas.",
+    "ratings": [5, 3, 4, 5]
+  },
+  {
+    "id": 10,
+    "name": "Charcoal Detox Paste",
+    "category": "Toothpastes",
+    "price": 10.99,
+    "image": "https://picsum.photos/seed/charcoal/400/400",
+    "description": "Activated charcoal pulls toxins and stains from the tooth surface for a natural white.",
+    "ratings": [4, 4, 4, 4]
+  }
+]

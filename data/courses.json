@@ -1,0 +1,47 @@
+
+[
+  {
+    "id": 1,
+    "title": "Advanced Periodontics & Implant Surgery",
+    "category": "courses",
+    "duration": "8 weeks",
+    "description": "A comprehensive deep dive into surgical techniques for gum disease and implant placement. Certified by the Dental Association.",
+    "tags": ["Surgery", "Clinical", "Advanced"]
+  },
+  {
+    "id": 2,
+    "title": "Digital Radiography Best Practices",
+    "category": "help",
+    "description": "A detailed technical guide on optimizing exposure settings and diagnostic interpretation of digital X-rays.",
+    "tags": ["Tech", "Diagnostics"]
+  },
+  {
+    "id": 3,
+    "title": "Faculty Research Protocol 2024",
+    "category": "faculty",
+    "description": "Standardized framework for clinical research projects within the Belleville Dental network.",
+    "tags": ["Research", "Admin"]
+  },
+  {
+    "id": 4,
+    "title": "Student Guide to Patient Communication",
+    "category": "student",
+    "description": "Soft skills training for dental students on how to explain complex procedures to anxious patients.",
+    "tags": ["Communication", "Basics"]
+  },
+  {
+    "id": 5,
+    "title": "Case Study: Full Mouth Reconstruction",
+    "category": "cases",
+    "description": "A 12-month longitudinal study on a 65-year-old patient requiring extensive restorative and cosmetic work.",
+    "tags": ["Restorative", "Longitudinal"]
+  },
+  {
+    "id": 6,
+    "title": "Pediatric Dentistry Fundamentals",
+    "category": "courses",
+    "duration": "4 weeks",
+    "description": "Techniques for managing behavior and providing high-quality care for our youngest patients.",
+    "tags": ["Pediatric", "Behavioral"]
+  }
+]

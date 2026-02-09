@@ -1,0 +1,30 @@
+
+[
+  {
+    "id": 1,
+    "title": "Effectiveness of Sonic Vibrations on Plaque Biofilms",
+    "type": "research",
+    "category": "Clinical Trials",
+    "date": "2024-01-15",
+    "summary": "A randomized controlled trial comparing oscillating-rotating vs sonic technology for biofilm disruption.",
+    "author": "Dr. Sarah Chen"
+  },
+  {
+    "id": 2,
+    "title": "Modern Sterilization Protocols (Infographic)",
+    "type": "document",
+    "category": "Hygiene",
+    "date": "2023-11-10",
+    "summary": "Visual guide to Class B autoclave cycles and instrument tracking requirements.",
+    "author": "Belleville Hygiene Dept."
+  },
+  {
+    "id": 3,
+    "title": "Future of 3D Printing in Prosthodontics",
+    "type": "video",
+    "category": "Technology",
+    "date": "2024-02-01",
+    "summary": "Expert panel discussion on the latest resins and hardware for in-office crown production.",
+    "author": "Dental Tech Insider"
+  }
+]
